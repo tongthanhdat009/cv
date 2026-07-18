@@ -25,6 +25,17 @@ https://www.overleaf.com/latex/templates/data-science-tech-cover-letter-template
 - section/education: schools and stuff
 - section/activities: optional, could comment out in resume.tex.
 
+### Local build
+
+The project is built with pdfLaTeX through `latexmk`:
+
+```bash
+make
+```
+
+Use `make watch` to rebuild whenever a `.tex` file changes, or `make clean`
+to remove intermediate build files. The generated document is `resume.pdf`.
+
 ### Editor:
 
 https://github.com/TimmyChan
