@@ -5,8 +5,18 @@
 % Assuming using "article" document class and letter sized paper.
 % FONT STUFF
 
-\RequirePackage[T1]{fontenc} %  Font encoding https://texfaq.org/FAQ-why-inp-font
-\RequirePackage[default,semibold]{sourcesanspro}
+ % Accented glyphs (U+1EA0-U+1EF9 in name) need Unicode fonts: XeLaTeX path uses
+ % fontspec + Source Sans 3; pdfLaTeX keeps legacy T1 setup.
+ \RequirePackage{iftex}
+ 
+ \ifPDFTeX
+ \RequirePackage[T1]{fontenc} %  Font encoding https://texfaq.org/FAQ-why-inp-font
+ \RequirePackage[default,semibold]{sourcesanspro}
+ \else
+ \RequirePackage{fontspec}
+ \fi
+ 
+ \RequirePackage[default,semibold]{sourcesanspro}
 \RequirePackage[10pt]{moresize}
 \usepackage{anyfontsize}
 \RequirePackage{csquotes}

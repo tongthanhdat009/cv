@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.7.15)  8 OCT 2026 14:37
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.7.15)  15 OCT 2026 01:08
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -741,7 +741,7 @@ Package rerunfilecheck Info: File `resume.out' has not changed.
 Here is how much of TeX's memory you used:
  14792 strings out of 468649
  247400 string characters out of 5445077
- 721106 words of memory out of 5000000
+ 722106 words of memory out of 5000000
  43577 multiletter control sequences out of 15000+600000
  705294 words of font info for 57 fonts, out of 8000000 for 9000
  319 hyphenation exceptions out of 8191
@@ -750,10 +750,10 @@ Here is how much of TeX's memory you used:
 Sans3-It.pfb></home/dat/.local/texlive/2026/texmf-dist/fonts/type1/adobe/source
 sans/SourceSans3-Regular.pfb></home/dat/.local/texlive/2026/texmf-dist/fonts/ty
 pe1/adobe/sourcesans/SourceSans3-Semibold.pfb>
-Output written on resume.pdf (1 page, 215051 bytes).
+Output written on resume.pdf (1 page, 215109 bytes).
 PDF statistics:
- 96 PDF objects out of 1000 (max. 8388607)
- 84 compressed objects within 1 object stream
+ 97 PDF objects out of 1000 (max. 8388607)
+ 85 compressed objects within 1 object stream
  14 named destinations out of 1000 (max. 500000)
  97 words of extra memory for PDF output out of 10000 (max. 10000000)
 

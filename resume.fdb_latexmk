@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1791445053.10599 "resume.tex" "resume.pdf" "resume" 1791445053.76621 0
+["pdflatex"] 1792001280.15675 "resume.tex" "resume.pdf" "resume" 1792001280.6972 0
   "/home/dat/.local/texlive/2026/texmf-dist/fonts/enc/dvips/sourcesans/a_2huowp.enc" 1777924363 3346 a365ee55455561715824ed64314870b0 ""
   "/home/dat/.local/texlive/2026/texmf-dist/fonts/enc/dvips/sourcesans/a_44crgg.enc" 1777924363 3189 07f24b21456d2816a1594a40998dce08 ""
   "/home/dat/.local/texlive/2026/texmf-dist/fonts/enc/dvips/sourcesans/a_d4iwsr.enc" 1777924363 2950 2924c6fbce4dd3dd0f5b11d67543abe1 ""
@@ -113,13 +113,13 @@
   "/home/dat/.local/texlive/2026/texmf.cnf" 1784052717.11613 496 01ab80fa0036a81d2df86fb0ac70c709 ""
   "TLCresume.sty" 1784052347.79421 1681 72d5a1d3e90a7e7471d8970298154b97 ""
   "_header.tex" 1784052347.79555 884 a49287087f72690c36a0cd0d5ba3fcf3 ""
-  "resume.aux" 1791445053.65042 1980 48e072eb2291ed0dd21168e69e7689fa "pdflatex"
-  "resume.out" 1791445053.65137 2168 8582b9756c79be48777c25e3ded06bb6 "pdflatex"
+  "resume.aux" 1792001280.60567 1980 48e072eb2291ed0dd21168e69e7689fa "pdflatex"
+  "resume.out" 1792001280.60635 2168 8582b9756c79be48777c25e3ded06bb6 "pdflatex"
   "resume.tex" 1789198317.58423 1986 8314e173feb1d7e66d90f6678c86fed4 ""
   "sections/activities.tex" 1784052347.79811 204 937d133ce4d09a2713996aece074eeec ""
   "sections/certification.tex" 1784052347.79827 642 e8df7118a57114bfc64857b62081c583 ""
   "sections/education.tex" 1788525186.08424 95 87183ef09c02e31182e1af2f42cfb131 ""
-  "sections/experience.tex" 1790080113.89572 8247 579294933f51ff1264d411870bbbe5f8 ""
+  "sections/experience.tex" 1792001276.30203 8653 fd39a7e7d009ced6ac9fc56a283c44fd ""
   "sections/objective.tex" 1790080253.47875 956 19692101d75bfdcdc83f7bb925acfeeb ""
   "sections/skills.tex" 1791444985.30081 450 8c50b29b7c038937ba6876e01068b6e4 ""
   "sections/work_experience.tex" 1790079883.40596 6173 d845a0027e27b1f9d976991b5c990520 ""

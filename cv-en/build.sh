@@ -13,7 +13,9 @@ else
 fi
 
 for role in "${roles[@]}"; do
-  ( cd "$here/roles/$role" && latexmk -pdf -interaction=nonstopmode resume.tex >/dev/null )
+   # AI role carries an accented name (TỐNG THÀNH ĐẠT): needs XeLaTeX, pdfLaTeX drops U+1EA0-U+1EF9.
+   if [ "$role" = "ai" ]; then engine="-xelatex"; else engine="-pdf"; fi
+   ( cd "$here/roles/$role" && latexmk "$engine" -interaction=nonstopmode resume.tex >/dev/null )
   out="TongThanhDat-Resume-0375718213-$role.pdf"
   cp "$here/roles/$role/resume.pdf" "$here/$out"
   echo "  en/$role -> $out ($(pdfinfo "$here/$out" | awk '/^Pages/{print $2}') page)"

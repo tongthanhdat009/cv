@@ -1,5 +1,10 @@
-\documentclass[10pt]{article}
-\usepackage[utf8]{inputenc}
+ % !TeX TS-program = xelatex
+ % Accented name (TỐNG THÀNH ĐẠT) needs Unicode engine: build with XeLaTeX.
+ \documentclass[10pt]{article}
+ \RequirePackage{iftex}
+ \ifPDFTeX
+ \usepackage[utf8]{inputenc}
+ \fi
 
 %====================
 % OFFICIAL PUBLIC OVERLEAF TEMPLATE
@@ -32,7 +37,7 @@
 %====================
 % CONTACT INFORMATION
 %====================
-\def\name{TONG THANH DAT} % Name Here
+ \def\name{TỐNG THÀNH ĐẠT} % Name Here
 \def\phone{0375718213}
 \def\city{Ho Chi Minh City, Vietnam}
 \def\email{tongthanhdat.work@gmail.com}
@@ -66,8 +71,9 @@
 % \newpage\pagestyle{others}
 
 
-\section{ACTIVITIES}
-\input{sections/activities}
+ % ACTIVITIES hidden in AI role: low JD fit, keeps 1-page with OnlineMarket entry.
+ % \section{ACTIVITIES}
+ % \input{sections/activities}
 
 
 \end{document}
