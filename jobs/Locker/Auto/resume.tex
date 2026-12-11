@@ -1,0 +1,45 @@
+ % !TeX TS-program = xelatex
+ % Accented name (TỐNG THÀNH ĐẠT) needs Unicode engine: build with XeLaTeX.
+ \documentclass[10pt]{article}
+ \RequirePackage{iftex}
+ \ifPDFTeX
+ \usepackage[utf8]{inputenc}
+ \fi
+
+\usepackage{TLCresume}
+
+%====================
+% CONTACT INFORMATION
+%====================
+ \def\name{TỐNG THÀNH ĐẠT} % Name Here
+\def\phone{0375718213}
+\def\city{Ho Chi Minh City, Vietnam}
+\def\email{tongthanhdat.work@gmail.com}
+\def\LinkedIn{dat-jadt} % linkedin.com/in/______
+\def\github{tongthanhdat009} % github username
+\def\role{AUTOMATION TESTER} % JOB TITLE
+
+\input{_header}
+\begin{document}\pagestyle{others}\thispagestyle{first_page}
+
+\input{sections/objective}
+
+\section{EDUCATION}
+\input{sections/education}
+
+
+\section{SKILLS}
+\input{sections/skills}
+
+\section{PROJECTS}
+\input{sections/experience}
+
+
+\section{WORK EXPERIENCE}
+\input{sections/work_experience}
+
+\section{CERTIFICATIONS}
+\input{sections/certification}
+
+\end{document}
+ 
