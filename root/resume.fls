@@ -1,6 +1,6 @@
-PWD F:\repo\cv\root
+PWD f:\repo\cv\root
 INPUT C:\Users\gamin\AppData\Local\MiKTeX\miktex\data\le\xetex\xelatex.fmt
-INPUT resume.tex
+INPUT f:\repo\cv\root\resume.tex
 OUTPUT resume.log
 INPUT C:\Users\gamin\AppData\Local\Programs\MiKTeX\tex\latex\base\article.cls
 INPUT C:\Users\gamin\AppData\Local\Programs\MiKTeX\tex\latex\base\article.cls
