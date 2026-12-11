@@ -1,33 +1,35 @@
-<!-- Generated: 2026-09-04 | Updated: 2026-09-04 -->
+<!-- Updated: 2026-12-11 -->
 
 # cv
 
 ## Purpose
 
-LaTeX resume (Overleaf TLC template fork). Single-page PDF output. Personal CV of Tống Thành Đạt.
+LaTeX resume (Overleaf TLC template fork) for Tống Thành Đạt. Single-page PDF output.
+`root/` is the base CV template; copy `root/` per target job into `jobs/` and tailor content there.
 
-## Key Files
+## Directory Structure
+
+| Path                   | Purpose                                                               |
+| ---------------------- | --------------------------------------------------------------------- |
+| `root/`                | Base LaTeX CV template (`resume.tex`, `_header.tex`, `TLCresume.sty`, `sections/`). Source of truth to copy per job. |
+| `jobs/`                | Job-specific tailored CV copies and job descriptions.                 |
+| `.vscode/settings.json`| Sets `latex-workshop.latex.build.forceRecipeUsage: false` so `% !TeX TS-program = xelatex` is respected. |
+
+## Key Files (inside `root/` and each `jobs/<job>/`)
 
 | File                                                                              | Description                                                          |
-| --------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
-| `resume.tex`                                                                      | Main doc: contact `\def`s + section order, `\input`s header/sections |
+| --------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
+| `resume.tex`                                                                      | Main doc: `% !TeX TS-program = xelatex`, contact `\def`s, section order |
 | `_header.tex`                                                                     | Fancyhdr contact header (`first_page` / `others` styles)             |
 | `TLCresume.sty`                                                                   | Style pkg: fonts, margins, colors, `zitemize`, `\skills`             |
-| `TongThanhDat-Resume-0375718213-{dev,tester,AI}.pdf`                              | Per-role built outputs                                               |
+| `sections/`                                                                       | Resume body sections (`objective`, `education`, `skills`, `experience`, `activities`) |
 | `resume.pdf` / `.aux` / `.log` / `.fls` / `.fdb_latexmk` / `.synctex.gz` / `.out` | Build artifacts, do not edit                                         |
-
-## Subdirectories
-
-| Directory   | Purpose                                                                                                                                         |
-| ----------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
-| `sections/` | Resume body sections (see `sections/AGENTS.md`)                                                                                                 |
-| `cv-en/`    | English CV, one self-contained LaTeX tree per role in `cv-en/roles/<role>/`; build all via `cv-en/build.sh` (pdfLaTeX)                          |
-| `cv-vi/`    | Vietnamese translation, same per-role layout; build all via `cv-vi/build.sh` (**XeLaTeX** — pdfLaTeX silently drops every Vietnamese diacritic) |
 
 ## For AI Agents
 
-### Working In This Directory
+### Working In This Repo
 
+- Treat `root/` as the base template. When tailoring for a job, copy `root/` into `jobs/<job-name>/` and edit that copy; only edit `root/` for global updates.
 - Edit `resume.tex` defs (`\name`, `\phone`, `\email`, `\role`) for header; reorder/toggle sections via `\input` lines.
 - Style tweaks go in `TLCresume.sty` (`highlight` color, margins); header layout in `_header.tex`.
 - Inactive content lives commented out with `%` — uncomment to restore, don't rewrite.
@@ -35,9 +37,8 @@ LaTeX resume (Overleaf TLC template fork). Single-page PDF output. Personal CV o
 
 ### Testing Requirements
 
-- Compile check: `latexmk -pdf resume.tex` (or `pdflatex`). Zero errors, 1-page target.
-- Compile check: `./cv-en/build.sh` and `./cv-vi/build.sh`. Every role must be 1 page, 0 errors; the Vietnamese build must also report `missing glyphs: 0`.
-- Verify per-role PDFs rebuild after content edits.
+- Compile with **XeLaTeX** (`latexmk -xelatex -interaction=nonstopmode resume.tex` or `xelatex resume.tex`). Do **not** use `pdflatex`: `\name{TỐNG THÀNH ĐẠT}` contains Vietnamese Unicode characters (`U+1ED0`, `U+1EA0`) that fail under `pdflatex`.
+- Target: 0 errors, 1-page PDF output.
 
 ### Common Patterns
 
@@ -46,8 +47,7 @@ LaTeX resume (Overleaf TLC template fork). Single-page PDF output. Personal CV o
 
 ## Dependencies
 
-### External
-
-- TeX Live: `sourcesanspro`, `moresize`, `fancyhdr`, `titlesec`, `enumitem`, `hyperref`, `xcolor`, `geometry`.
+- **MiKTeX / TeX Live**: `sourcesanspro`, `moresize`, `fancyhdr`, `titlesec`, `enumitem`, `hyperref`, `xcolor`, `geometry`.
+- **Perl** (e.g. Strawberry Perl) required on Windows for `latexmk`.
 
 <!-- MANUAL: Any manually added notes below this line are preserved on regeneration -->
