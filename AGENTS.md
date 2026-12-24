@@ -51,3 +51,7 @@ LaTeX resume (Overleaf TLC template fork) for Tống Thành Đạt. Single-page 
 - **Perl** (e.g. Strawberry Perl) required on Windows for `latexmk`.
 
 <!-- MANUAL: Any manually added notes below this line are preserved on regeneration -->
+
+### Projects under maintenance
+
+- Omit Odoo Multi-Channel & AI Gateway and Flashcard Learning Hub (`Flashcard-Learning-Hub`) from every new CV and cover letter until Đạt asks to include them again. This applies to job-specific versions and material reused from `jobs/`. Check the final text and links for references to either project.

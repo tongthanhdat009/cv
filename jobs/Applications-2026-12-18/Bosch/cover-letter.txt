@@ -1,0 +1,12 @@
+Dear Bosch Hiring Team,
+
+I am applying for the AI Engineer Intern position in Ho Chi Minh City. I’m especially interested in how your team can use AI agents to help automotive software engineers reproduce a failure from a log and turn it into a test case.
+
+In my personal Odoo project, I built a Python gateway that lets a language model call five approved tools. I wrote pytest checks for tool behavior as part of a suite of over 100 unit tests and agent evaluations. At TechVanguard, I reviewed code and used SQL to verify that API responses matched the underlying records.
+
+At Bosch, I would like to test whether an agent can identify the relevant log entries, explain a suspected cause and generate a test that fails on the original code and passes after the fix.
+
+I have completed my IT coursework at Saigon University and expect to graduate in March 2027. I can start immediately. Thank you for considering my application.
+
+Kind regards,
+Tống Thành Đạt

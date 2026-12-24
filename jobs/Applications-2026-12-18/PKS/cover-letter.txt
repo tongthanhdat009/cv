@@ -1,0 +1,12 @@
+Dear PKS Hiring Team,
+
+I am applying for the remote Frontend Developer internship. I like working on the details that make a screen useful, from how a shopper finds a product to what happens when they add it to their cart.
+
+For Áo Dài Nhà Uyên, I built a responsive storefront with React, TypeScript and Vite. Shoppers could ask for styling advice through a chat interface. On OnlineMarket, I connected a storefront and admin dashboard to the same API, added an option to put products in the cart directly from chat and wrote Playwright tests for both applications.
+
+I have also designed checkout prototypes in Figma. At PKS, I would use that experience to turn designs into React components, check layouts across screen sizes and document bugs with steps that teammates can reproduce.
+
+I have completed my IT coursework at Saigon University and expect to graduate in March 2027. I am available to start immediately and would be glad to walk you through my frontend work.
+
+Best regards,
+Tống Thành Đạt

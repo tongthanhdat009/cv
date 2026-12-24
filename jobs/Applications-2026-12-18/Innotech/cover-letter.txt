@@ -1,0 +1,14 @@
+Dear Innotech Vietnam Hiring Team,
+
+I’m applying for the QC Intern position in Đông Hòa. I use Codex on personal projects, and I’m particularly interested in how your team tests whether a coding agent follows the full request. A shopping cart fix, for example, can pass a test for adding an item while breaking the way existing quantities are updated.
+
+On OnlineMarket, I wrote Playwright regression tests for both the customer and admin interfaces and checked cart updates and audit logs. For Áo Dài Nhà Uyên, I compared Vertex AI responses with source data and used discrepancies to refine prompts. I also tested how a language model interacts with five approved tools in my personal Odoo gateway project.
+
+At Innotech, I’d like to turn cases like the cart example into repeatable tests. I would run the generated code, inspect the diff for unrelated changes and record the prompt, model version, logs and reproduction steps so another tester could compare results across releases.
+
+I’ve completed my IT coursework at Saigon University and expect to graduate in March 2027. I’m available to start full-time immediately.
+
+Thank you for considering my application.
+
+Best regards,
+Tống Thành Đạt

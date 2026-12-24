@@ -1,0 +1,12 @@
+Dear REVER Hiring Team,
+
+I am applying for the AI & Data Engineer Intern position. What interests me most about Quản Gia REVER is how a buyer can tell whether an answer about a property reflects the latest listing data.
+
+On Áo Dài Nhà Uyên, I checked a Vertex AI assistant’s answers against source records, documented discrepancies and used those examples to refine prompts. In a separate academic project, I labeled Vietnamese student feedback, fine-tuned PhoBERT and compared its predictions with two baseline methods. My internship at TechVanguard also gave me practice writing SQL queries to verify API responses.
+
+At REVER, I would like to build a small set of buyer questions paired with verified listing details. When an answer is wrong, I would check the source record and the information retrieved for the model before trying a new prompt. That would help the team decide where to fix the problem.
+
+I have completed my IT coursework at Saigon University and can start immediately. Thank you for considering my application.
+
+Kind regards,
+Tống Thành Đạt

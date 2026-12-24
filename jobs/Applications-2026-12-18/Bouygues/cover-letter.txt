@@ -1,0 +1,10 @@
+Dear Bouygues Construction IT Vietnam Hiring Team,
+
+I am applying for the Software Developer internship in Ho Chi Minh City. Your team builds applications that colleagues use in their daily work. I enjoyed a similar challenge when I built an appointment system for a public service center in Cho Lon. Residents could book visits and rate services through a website or a Zalo Mini App. Their feedback helped me identify defects in the service.
+
+At TechVanguard, I worked on a university portal in PHP and Laravel. I used Postman and SQL to check that the API returned the right records. On OnlineMarket, I wrote Playwright tests for the customer and admin interfaces, which share a single API. I would bring that habit of checking changes from both sides of an application to your team.
+
+I have completed my IT coursework at Saigon University and expect to graduate in March 2027. I can start immediately. I would welcome the chance to discuss how I could contribute to your web applications and learn Angular from your developers.
+
+Best regards,
+Tống Thành Đạt
