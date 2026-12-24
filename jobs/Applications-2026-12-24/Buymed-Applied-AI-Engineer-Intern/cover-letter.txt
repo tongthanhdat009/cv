@@ -1,0 +1,13 @@
+Dear Buymed / Circa Pharmacy Hiring Team,
+
+I am applying for the Applied AI Engineer Intern position. I am a final-year Information Technology student at Saigon University (GPA 7.64/10), based in Ho Chi Minh City, with coursework completed and graduation expected in March 2027. The role's focus on AI agents, LLM APIs, and tool-using chatbots matches the direction I have been building toward through internships, freelance work, and deployed projects.
+
+In OnlineMarket, I shipped AI assistants with SSE streaming, seven function tools, history compaction, and agent runs with auto-analysis, plus a customer AI chat that can add items to the cart. In Ao Dai Nha Uyen, I built Vertex AI chat consultation and business-analysis features, reviewed model responses against source data, and refined prompts through structured feedback loops.
+
+That combination of agent tooling and full-stack delivery (React/TypeScript, ASP.NET Core, PostgreSQL/MySQL, REST APIs) is what I would bring to Buymed / Circa Pharmacy: building AI features that are integrated into a real product, observable, and tested rather than demos.
+
+I hold TOEIC Listening & Reading 695/990 and Aptis ESOL General CEFR B2. My GitHub is github.com/tongthanhdat009, and I am happy to walk through any project, its trade-offs, and what I would improve next. Thank you for considering my application.
+
+Kind regards,
+Tống Thành Đạt
+tongthanhdat.work@gmail.com | 0375718213

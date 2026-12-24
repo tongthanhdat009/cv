@@ -1,0 +1,13 @@
+Dear KMS Technology Hiring Team,
+
+I am applying for the AI/ML Engineer Intern position. I am a final-year Information Technology student at Saigon University (GPA 7.64/10), based in Ho Chi Minh City, with coursework completed and graduation expected in March 2027. The role's focus on machine learning and NLP applied to real products matches the direction I have been building toward through internships, freelance work, and deployed projects.
+
+For Student Feedback Sentiment Analysis, I built a PhoBERT fine-tuning pipeline with PyTorch, annotated Vietnamese feedback into labeled segments, benchmarked PhoBERT against TF-IDF and SentiWordNet, exposed the model through a Flask API, and co-authored a report presented at the AIIA Conference. I have also shipped LLM chat features in OnlineMarket and Ao Dai Nha Uyen.
+
+I would bring that mix of model work and product engineering (Python, SQL, REST APIs, Git, Linux VPS/Nginx) to KMS Technology, with care for evaluation: checking model output against source data instead of trusting it blindly.
+
+I hold TOEIC Listening & Reading 695/990 and Aptis ESOL General CEFR B2. My GitHub is github.com/tongthanhdat009, and I am happy to walk through any project, its trade-offs, and what I would improve next. Thank you for considering my application.
+
+Kind regards,
+Tống Thành Đạt
+tongthanhdat.work@gmail.com | 0375718213

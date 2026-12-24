@@ -1,0 +1,13 @@
+Dear discovermarket Hiring Team,
+
+I am applying for the Data & AI Engineer Intern position. I am a final-year Information Technology student at Saigon University (GPA 7.64/10), based in Ho Chi Minh City, with coursework completed and graduation expected in March 2027. The role's focus on data foundations and practical AI features matches the direction I have been building toward through internships, freelance work, and deployed projects.
+
+My background combines data work and AI product delivery: a PhoBERT sentiment pipeline with PyTorch and a Flask API, an internal platform at WorldQuant BRAIN for managing research accounts, alpha expressions, and simulation metrics (.NET, PostgreSQL, React), and AI assistants with function tools in OnlineMarket.
+
+At discovermarket, I would focus on reliable data and API foundations (Python, SQL, PostgreSQL/MySQL, REST/JSON) so AI features can be measured, debugged, and improved with evidence.
+
+I hold TOEIC Listening & Reading 695/990 and Aptis ESOL General CEFR B2. My GitHub is github.com/tongthanhdat009, and I am happy to walk through any project, its trade-offs, and what I would improve next. Thank you for considering my application.
+
+Kind regards,
+Tống Thành Đạt
+tongthanhdat.work@gmail.com | 0375718213
