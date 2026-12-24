@@ -4,7 +4,7 @@ Batch tailor ngày 24/12/2026 cho Tống Thành Đạt (AI Agent Engineer intern
 
 **Quan trọng:**
 - Research kiểm tra ngày 24/12/2026; hạn/trạng thái có thể đổi. Mở link gốc và xác nhận còn nhận hồ sơ trước khi nộp. Chưa có application nào được nộp tự động.
-- Compile từng CV bằng **XeLaTeX** (`latexmk -xelatex -interaction=nonstopmode resume.tex`), kiểm tra 1 trang. Môi trường tạo batch này không có XeLaTeX nên PDF chưa được build sẵn.
+- Compile từng CV bằng **XeLaTeX** (`latexmk -xelatex -interaction=nonstopmode resume.tex`), kiểm tra 1 trang. Toàn bộ 50 bản đã được build thử bằng XeLaTeX (TeX Live 2026) và kiểm tra 1 trang ngày 24/12/2026; repo giữ source LaTeX, bản PDF được gửi kèm riêng trong file zip.
 - Hai dự án đang bảo trì theo ghi chú trong `AGENTS.md` ở gốc repo đã được loại khỏi toàn bộ text/link của batch này.
 - Đã loại khỏi batch: Vidratek (trang careers chính thức ghi Closed), Endava C++/Linux (khớp 2/5), The Grand Ho Tram Data (2/5), LIKE LION Bubble/no-code (lệch hướng), tin ẩn danh Data & Sustainability, NVIDIA KHAI (trùng NVIDIA, thiên CV), LucentraCode (chưa rõ eligibility tại Việt Nam/mô hình competition), Alixpay (Junior/Middle, Node/fintech). Các công ty đã tailor 15–18/12 (Bosch, Alignerr, Bouygues, Innotech, PKS, Rever, Locker) không lặp lại.
 - Cùng công ty nhiều vai trò (KMS x4, GeoComply x3, Edtronaut x2, NVIDIA x2, ShopBack x2): nên nộp vai trò khớp nhất trước, tránh nộp dàn trải cùng lúc.
