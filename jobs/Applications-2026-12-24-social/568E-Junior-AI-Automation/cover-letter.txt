@@ -1,0 +1,11 @@
+Dear 568E Entertainment Hiring Team,
+
+I am applying for the Junior Software Engineer - AI and Automation position. I am a final-year Information Technology student at Saigon University (GPA 7.64/10), based in District 11, Ho Chi Minh City, with coursework completed and graduation expected in March 2027.
+
+I built AI assistants with seven function tools, SSE streaming, agent runs and customer chat add-to-cart in OnlineMarket, plus Vertex AI consultation with prompt refinement and feedback loops in Ao Dai Nha Uyen. Backend work includes REST/JSON APIs, PostgreSQL/MySQL, audit logs, transactional email and Linux VPS/Nginx deployment. I am a final-year student graduating March 2027 applying under the JD's '1 year or equivalent ability' wording, not claiming one full year of employment. RAG/embeddings/vector databases are learning areas. Available immediately Monday-Friday in Tan Binh.
+
+English: TOEIC Listening & Reading 695/990, Aptis ESOL General CEFR B2. GitHub: github.com/tongthanhdat009. Thank you for considering my application.
+
+Kind regards,
+Tống Thành Đạt
+tongthanhdat.work@gmail.com | 0375718213

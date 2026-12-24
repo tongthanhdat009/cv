@@ -1,0 +1,11 @@
+Dear DECOX Hiring Team,
+
+I am applying for the Backend Developer Intern position. I am a final-year Information Technology student at Saigon University (GPA 7.64/10), based in District 11, Ho Chi Minh City, with coursework completed and graduation expected in March 2027.
+
+I built backend services for commerce and appointment booking: REST/JSON APIs, PostgreSQL/MySQL, audit logging, feedback/rating, transactional email and S3-compatible storage, deployed with PM2/Nginx. I also worked with PHP/Laravel, SQL and Postman during an internship, and build React/TypeScript frontends that consume the APIs I design. Final-year student graduating March 2027, available immediately for the Thu Thiem internship.
+
+English: TOEIC Listening & Reading 695/990, Aptis ESOL General CEFR B2. GitHub: github.com/tongthanhdat009. Thank you for considering my application.
+
+Kind regards,
+Tống Thành Đạt
+tongthanhdat.work@gmail.com | 0375718213

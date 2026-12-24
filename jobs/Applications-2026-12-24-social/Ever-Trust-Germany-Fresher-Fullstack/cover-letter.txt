@@ -1,0 +1,11 @@
+Dear Ever Trust Germany Hiring Team,
+
+I am applying for the Fresher Full-stack Developer position. I am a final-year Information Technology student at Saigon University (GPA 7.64/10), based in District 11, Ho Chi Minh City, with coursework completed and graduation expected in March 2027.
+
+I built OnlineMarket, a self-made full-stack commerce product with React 19/TypeScript, ASP.NET Core, MySQL, SSE AI assistants with function tools, audit logging and Playwright E2E tests, deployed on a Linux VPS with PM2/Nginx. GitHub: github.com/tongthanhdat009. My production stack is React/TypeScript plus .NET/Python rather than Next.js/NestJS, stated honestly; I learn frameworks from TypeScript, REST and database fundamentals and use Claude Code/Codex daily with code review and tests. I prefer the 10:00-18:00 shift in District 4 and can start immediately.
+
+English: TOEIC Listening & Reading 695/990, Aptis ESOL General CEFR B2. GitHub: github.com/tongthanhdat009. Thank you for considering my application.
+
+Kind regards,
+Tống Thành Đạt
+tongthanhdat.work@gmail.com | 0375718213

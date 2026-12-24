@@ -1,0 +1,11 @@
+Dear Bouygues Construction IT Vietnam Hiring Team,
+
+I am applying for the Software Developer Intern position. I am a final-year Information Technology student at Saigon University (GPA 7.64/10), based in District 11, Ho Chi Minh City, with coursework completed and graduation expected in March 2027.
+
+I develop front-end and back-end features for commerce, booking and AI chat products with React/TypeScript, ASP.NET Core, Python, PHP/Laravel foundations, PostgreSQL/MySQL and REST/JSON APIs. I test with Postman and Playwright, deploy on Linux VPS/Nginx, and read existing codebases before extending them. Angular is a learning area; my frontend production experience is React. Final-year student graduating March 2027, available immediately onsite in Tan Binh.
+
+English: TOEIC Listening & Reading 695/990, Aptis ESOL General CEFR B2. GitHub: github.com/tongthanhdat009. Thank you for considering my application.
+
+Kind regards,
+Tống Thành Đạt
+tongthanhdat.work@gmail.com | 0375718213

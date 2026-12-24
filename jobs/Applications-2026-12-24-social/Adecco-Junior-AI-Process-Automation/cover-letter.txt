@@ -1,0 +1,11 @@
+Dear Adecco Vietnam Hiring Team,
+
+I am applying for the Junior AI and Process Automation Specialist position. I am a final-year Information Technology student at Saigon University (GPA 7.64/10), based in District 11, Ho Chi Minh City, with coursework completed and graduation expected in March 2027.
+
+I built AI assistants with function tools and structured validation against source data, Vertex AI chat with prompt refinement, and automation features including audit logs, feedback loops, transactional email and API integrations. Python/SQL and PyTorch/PhoBERT evaluation are part of my background. I am a final-year student graduating March 2027, not yet a fresh graduate, applying as a stretch. Power BI, KNIME/RPA, Azure and computer vision are building areas; Excel is basic working level. English intermediate: TOEIC 695, Aptis B2.
+
+English: TOEIC Listening & Reading 695/990, Aptis ESOL General CEFR B2. GitHub: github.com/tongthanhdat009. Thank you for considering my application.
+
+Kind regards,
+Tống Thành Đạt
+tongthanhdat.work@gmail.com | 0375718213
