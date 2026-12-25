@@ -1,0 +1,8 @@
+Dear WRS Health team,
+
+I am a final-year IT student at Saigon University (graduation expected March 2027) applying for the remote AI Engineer role. My relevant work includes a PhoBERT fine-tuning pipeline for Vietnamese sentiment analysis (PyTorch, benchmarked against TF-IDF/SentiWordNet, served via Flask API), Vertex AI chat features where I reviewed model responses against source data and refined prompts through structured feedback loops, and AI assistants with function tools and SSE streaming in a deployed commerce platform.
+
+I have not yet worked in healthcare/EHR or fine-tuned large language models, and I am applying because the role sits exactly where I want to grow: reliable LLM/NLP features inside a real product. I am based in Ho Chi Minh City and available to collaborate during US Eastern business hours.
+
+Thank you for your consideration.
+Tong Thanh Dat
